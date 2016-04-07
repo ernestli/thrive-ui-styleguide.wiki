@@ -1,4 +1,4 @@
 
-<div style="background-color:red">
+<div style="text-color:red">
 hello
 </div>
