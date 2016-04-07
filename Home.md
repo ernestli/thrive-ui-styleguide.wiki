@@ -1,4 +1,7 @@
+<style>
+#foo {color: red}
+</style>
 
-<div>
-  hello
-</div>
+<p id="foo">foo</p>
+
+<p style="color: blue">bar</p>
